@@ -268,12 +268,13 @@ if(!location.hash)c.add('opening')})(document)
 <main>
 <section class="hero" id="top">
   <div class="stage" id="stage">
-    <div class="poster"></div><canvas id="hall" aria-hidden="true"></canvas><div class="veil"></div><div class="flood"></div>
+    <div class="poster"></div><canvas id="hall" aria-hidden="true"></canvas><div class="veil"></div><div class="flood"></div><svg class="gx-orn" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><g fill="none" stroke="#C8A96A" stroke-width="1.2"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="78"/><polygon points="100,8 122,78 192,100 122,122 100,192 78,122 8,100 78,78"/><polygon points="100,30 114,86 170,100 114,114 100,170 86,114 30,100 86,86"/><rect x="42" y="42" width="116" height="116"/><rect x="42" y="42" width="116" height="116" transform="rotate(45 100 100)"/></g></svg>
     <div class="copy c1">
+      <p class="gx-badge">جمعية مرخصة برقم ٥٠٦٩ · حوكمة ٩٨٪</p>
       <h1><span>مجالس تدارس</span><span>القرآن الكريم</span></h1>
       <p class="motto">علمٌ يُبنى، وثقةٌ تُثبتها الحوكمة</p>
       <p class="org">جمعية تدارس التعليمية بمكة المكرمة</p>
-      <div class="cta"><a class="btn" href="#programs">تعرّف على برامجنا</a><a class="btn alt" href="https://wa.me/966550427304" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500l1.300-4.300A8.700 8.700 0 1 1 8 19.300z"/><path d="M9 8.300c-.6 3.300 3.300 7.200 6.700 6.700l.6-1.700-2-1.200-1 .8c-1-.5-1.800-1.300-2.200-2.200l.8-1-1.200-2z"/></svg>تواصل واتساب</a></div>
+      <div class="cta"><a class="btn gx-cta-progs" href="#programs">استكشف البرامج</a><a class="btn alt gx-cta-wa" href="https://wa.me/966550427304" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500l1.300-4.300A8.700 8.700 0 1 1 8 19.300z"/><path d="M9 8.300c-.6 3.300 3.300 7.200 6.700 6.700l.6-1.700-2-1.200-1 .8c-1-.5-1.800-1.300-2.200-2.200l.8-1-1.200-2z"/></svg>تواصل واتساب</a></div>
     </div>
     <div class="copy c2" aria-hidden="true"><p><small>قال رسول الله صلى الله عليه وسلم</small>«وما اجتمع قومٌ في بيتٍ من بيوت الله، يتلون كتاب الله، ويتدارسونه بينهم»</p></div>
     <p class="demo-tag demo-only">نموذج تصميم مقترح، وليس الموقع الرسمي</p>
@@ -568,6 +569,7 @@ if(!location.hash)c.add('opening')})(document)
     <div>
       <h2>الحوكمة والشفافية</h2>
       <span class="num">٩٨٪</span>
+      <span class="gx-ring" id="gxGovRing" role="img" aria-label="حلقة تمثل درجة الحوكمة ٩٨ بالمئة"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="gx-ring-bg" cx="50" cy="50" r="42"/><circle class="gx-ring-fg" cx="50" cy="50" r="42"/></svg><b>٩٨٪</b></span>
       <p class="say">نتيجة الجمعية في تقييم الحوكمة لعام ٢٠٢٥ لدى المركز الوطني لتنمية القطاع غير الربحي، ووثائقها منشورة لمن أراد الاطلاع.</p>
       <ul class="docs">
         <li><a href="https://drive.google.com/file/d/1-L1y6VoKYCzy59QupjX-hvv6MM0H6VGZ/view?usp=sharing" target="_blank" rel="noopener">تقرير نتيجة الحوكمة ٢٠٢٥<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M7 8.500V17H15.500"/></svg></a></li>
@@ -599,7 +601,7 @@ if(!location.hash)c.add('opening')})(document)
       <address>
         <div><span>العنوان</span><b>مكة المكرمة، بطحاء قريش، برج النماء العقاري</b><br><a class="map" href="https://maps.app.goo.gl/wimrERhMY1WBotp98" target="_blank" rel="noopener">افتح الموقع على الخريطة</a></div>
         <div><span>الجوال وواتساب</span><a href="tel:+966550427304" dir="ltr">٠٥٥٠٤٢٧٣٠٤</a></div>
-        <div><span>البريد الإلكتروني</span><a href="mailto:tadarus.edu.makkah@gmail.com" dir="ltr">tadarus.edu.makkah@gmail.com</a></div>
+        <div><span>البريد الإلكتروني</span><a href="mailto:tadarus.edu.makkah@gmail.com" dir="ltr">tadarus.edu.makkah@gmail.com</a> <button class="gx-copy" id="gxCopyEmail" type="button" aria-live="polite">نسخ البريد</button></div>
       </address>
     </div>
     <form id="form" novalidate>
@@ -983,6 +985,77 @@ fm.addEventListener('submit',function(e){
 fm.addEventListener('input',function(e){var x=$(e.target.id+'E');if(x&&x.textContent&&e.target.value.trim()){x.textContent='';e.target.removeAttribute('aria-invalid')}});
 })();
 
+</script>
+
+<!-- تحسينات خطة Gemini: الليل المكي والذهب المطفي والرق العاجي -->
+<nav class="gx-mobile-bar" aria-label="تواصل سريع">
+  <a class="gx-mb-wa" href="https://wa.me/966550427304" target="_blank" rel="noopener">واتساب الجمعية</a>
+  <a class="gx-mb-mail" href="mailto:tadarus.edu.makkah@gmail.com">البريد الإلكتروني</a>
+</nav>
+<style>
+:root{--mk-night:#0B2B26;--mk-surface:#113832;--mk-gold:#C8A96A;--mk-ivory:#F6F3EC;--mk-ink:#1E2421}
+body{font-family:'Tajawal',sans-serif;line-height:1.8;color:var(--mk-ink);background:var(--mk-ivory)}
+.hero{background:radial-gradient(circle at 50% 42%,var(--mk-surface) 0%,var(--mk-night) 72%)}
+.gx-orn{position:absolute;top:50%;left:50%;width:min(92vw,640px);height:auto;transform:translate(-50%,-50%);opacity:.07;pointer-events:none;animation:gxSpin 60s linear infinite}
+@keyframes gxSpin{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+.gx-badge{display:inline-flex;align-items:center;gap:.5em;min-height:40px;padding:6px 18px;margin:0 0 18px;border:1px solid rgba(200,169,106,.75);border-radius:999px;background:rgba(11,43,38,.55);color:#F0DFB2;font-weight:700;font-size:.95rem;backdrop-filter:blur(6px)}
+.btn,.nav a,.docs a,address a{min-height:48px}
+.nav a{display:inline-flex;align-items:center}
+.hero .gx-cta-wa{background:linear-gradient(135deg,#DCC084,var(--mk-gold));color:var(--mk-night);font-weight:800}
+.hero .gx-cta-progs{background:rgba(11,43,38,.35);color:#F6F3EC;box-shadow:inset 0 0 0 1.5px var(--mk-gold)}
+.gx-ring{position:relative;display:inline-grid;place-items:center;width:104px;height:104px;margin-inline-start:18px;vertical-align:middle}
+.gx-ring svg{width:104px;height:104px;transform:rotate(-90deg)}
+.gx-ring circle{fill:none;stroke-width:8}
+.gx-ring-bg{stroke:rgba(200,169,106,.22)}
+.gx-ring-fg{stroke:var(--mk-gold);stroke-linecap:round;stroke-dasharray:263.9;stroke-dashoffset:263.9;transition:stroke-dashoffset 1.6s ease}
+.gx-ring b{position:absolute;color:#F0DFB2;font-size:1.25rem}
+.gx-copy{min-height:48px;padding:8px 20px;margin-inline-start:10px;border:1px solid var(--mk-gold);border-radius:999px;background:transparent;color:#F0DFB2;font-family:'Tajawal',sans-serif;font-weight:700;cursor:pointer}
+.gx-copy.done{background:var(--mk-gold);color:var(--mk-night)}
+html.gx-js .gx-reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+html.gx-js .gx-reveal.gx-in{opacity:1;transform:none}
+.gx-mobile-bar{display:none}
+@media(max-width:860px){
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .gx-mobile-bar{position:fixed;z-index:60;inset-inline:12px;bottom:calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;padding:8px;border:1px solid rgba(200,169,106,.55);border-radius:20px;background:rgba(11,43,38,.94);backdrop-filter:blur(10px);box-shadow:0 14px 34px rgba(4,33,26,.4)}
+  .gx-mobile-bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;text-decoration:none;font-weight:800;font-size:1rem}
+  .gx-mb-wa{background:linear-gradient(135deg,#DCC084,var(--mk-gold));color:var(--mk-night)}
+  .gx-mb-mail{background:transparent;color:#F6F3EC;box-shadow:inset 0 0 0 1.5px var(--mk-gold)}
+  .fab{bottom:calc(104px + env(safe-area-inset-bottom))}
+  .gx-badge{font-size:.88rem}
+  .gx-ring{width:88px;height:88px;margin-inline-start:8px}
+  .gx-ring svg{width:88px;height:88px}
+}
+@media(prefers-reduced-motion:reduce){
+  .gx-orn{animation:none}
+  html.gx-js .gx-reveal{opacity:1;transform:none;transition:none}
+  .gx-ring-fg{transition:none}
+}
+</style>
+<script>
+(function(){
+  var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!calm)document.documentElement.classList.add('gx-js');
+  /* حلقة الحوكمة ٩٨٪ */
+  var ring=document.getElementById('gxGovRing');
+  if(ring){
+    var fg=ring.querySelector('.gx-ring-fg'),C=263.9,target=C-(98/100)*C;
+    if(calm||!('IntersectionObserver' in window)){fg.style.strokeDashoffset=target}
+    else new IntersectionObserver(function(e,o){if(e[0].isIntersecting){fg.style.strokeDashoffset=target;o.disconnect()}},{threshold:.5}).observe(ring);
+  }
+  /* نسخ البريد */
+  var cp=document.getElementById('gxCopyEmail');
+  if(cp)cp.addEventListener('click',function(){
+    var done=function(){cp.textContent='تم نسخ البريد ✓';cp.classList.add('done');setTimeout(function(){cp.textContent='نسخ البريد';cp.classList.remove('done')},2600)};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText('tadarus.edu.makkah@gmail.com').then(done).catch(done);
+    else done();
+  });
+  /* Fade-up هادئ */
+  if(!calm&&'IntersectionObserver' in window){
+    var els=document.querySelectorAll('section h2,.docs li,address>div,.progs article,.news article');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('gx-in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el){el.classList.add('gx-reveal');io.observe(el)});
+  }
+})();
 </script>
 </body>
 </html>
