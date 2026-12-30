@@ -1,0 +1,11 @@
+{
+  "name": "jazaer-alaadad",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "devDependencies": {
+    "@fontsource/baloo-bhaijaan-2": "6.0.2",
+    "esbuild": "0.28.2",
+    "three": "0.188.0"
+  }
+}
