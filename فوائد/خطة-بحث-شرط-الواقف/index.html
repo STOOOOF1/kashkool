@@ -60,7 +60,7 @@ button:disabled{opacity:.6;cursor:default}:focus-visible{outline:3px solid var(-
 <body>
 <header><div class="in two">
 <div>
-<span class="draft">خطة أولية للنقاش، ديسمبر 2026</span>
+<span class="draft">خطة أولية للنقاش، رجب 1448 هـ</span>
 <h1>هل يصيب ChatGPT في تفسير شرط الواقف؟</h1>
 <p>قد يصح الحساب ويخطئ النموذج في تحديد من يستحق. في مسألة افتراضية، صرف نحو <strong>25,700 ريال من 210,000</strong> إلى غير مستحقيها بحسب قسمتنا المرجعية المبدئية، ثم صحّح القسمة لما وُجِّه إلى خطوات العمل.</p>
 <p>يدرس البحث هذه الأخطاء في الوقف الذري على المذهب الحنبلي، وما الذي يقللها.</p>
@@ -246,7 +246,7 @@ const K=[...document.querySelectorAll('.q')].map(q=>{
 const draw=N=>{
   for(const o of K){o.L.textContent='';
     N.filter(n=>n.q===o.k||(o.k==='general'&&!K.some(x=>x.k===n.q))).forEach(n=>{
-      const v=el('div','','nt'),day=n.at?new Date(n.at).toLocaleDateString('ar-u-ca-gregory-nu-latn',{day:'numeric',month:'long',year:'numeric'}):'';
+      const v=el('div','','nt'),day=n.at?new Date(n.at).toLocaleDateString('ar-SA-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'long',year:'numeric'}):'';
       const b=el('button','حذف');b.type='button';
       b.onclick=async()=>{if(!b.dataset.ok){b.dataset.ok=1;b.textContent='تأكيد الحذف';setTimeout(()=>{delete b.dataset.ok;b.textContent='حذف'},4000);return}
         b.disabled=true;try{const fd=new FormData();fd.set('id',n.id);await api('?action=delete',{method:'POST',body:fd});o.m.textContent='حُذفت الملاحظة.';await refresh()}catch{b.disabled=false;o.m.textContent='تعذّر الحذف.'}};
