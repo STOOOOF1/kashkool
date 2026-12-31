@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>خطة بحث شرط الواقف</title>
+<meta name="claude:search" content="صفحة عربية تعرض خطة بحث أولية عن أخطاء ChatGPT في تفسير شروط الواقفين في الوقف الذري، للنقاش مع مشرف أكاديمي. فيها رسم لشجرة مستحقين، ومقارنة قسمتين بالأعمدة، والسؤال والفرضية والمنهج والدراسات السابقة وأسئلة للمشرف، وخانة تحت كل سؤال يكتب فيها ملاحظته أو يسجلها بصوته وتُحفظ. ألوانها خمري ومرجاني على أبيض. Arabic research proposal, waqf, LLM evaluation.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0d14);--ink:light-dark(#24141c,#f6eaf0);--mute:light-dark(#6a5360,#c9b2be);--soft:light-dark(#f8e9ee,#2c1721);--line:light-dark(#e3cbd5,#4d2f3d);--deep:light-dark(#5b1233,#430b25);--main:light-dark(#8a1c4d,#f29bbd);--bad:light-dark(#c8401a,#ff9068)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.in{max-width:1120px;margin:auto}
+h1,h2{font-family:"El Messiri",Tahoma,serif;line-height:1.3;margin:0 0 14px;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(25px,3.4vw,34px)}
+h3{font-size:18px;margin:0 0 6px}p{margin:0 0 14px;max-width:66ch}
+a{color:var(--main);text-underline-offset:4px}
+header{background:var(--deep);color:#fff}header p{color:#fbe3ec}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.top{align-items:start}
+.soft{background:var(--soft)}
+.draft{display:inline-block;background:#fff;color:#5b1233;font-weight:700;font-size:15px;padding:3px 14px;border-radius:4px;margin-bottom:18px}
+svg{display:block;width:100%;height:auto}
+svg text{font:500 13px "IBM Plex Sans Arabic",Tahoma,sans-serif;text-anchor:middle;fill:#fff}
+figure{margin:0}figcaption{font-size:15px;line-height:1.7;color:#fbe3ec;margin-top:10px}
+.k{display:inline-block;width:30px;border-top:3px solid #fff;vertical-align:middle;margin-inline-end:6px}.k.b{border-top:3px dashed #ffa483}
+.big{font-weight:500;font-size:clamp(19px,2.3vw,24px);line-height:1.75;max-width:none}
+.tag{font-size:14px;font-weight:700;color:var(--main);display:block}
+.row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 12px;align-items:center;margin-bottom:18px}
+.row b{grid-row:span 2}
+.bar{display:flex;align-items:center;gap:8px;font-size:15px;font-variant-numeric:tabular-nums}
+.bar i{height:20px;background:var(--main);flex:none;border-radius:2px}.bar.b i{background:var(--bad)}
+.t{width:calc(100% - 70px);display:flex;gap:8px;align-items:center}
+ul,ol{margin:0;padding-inline-start:22px}li{margin-bottom:10px;max-width:66ch}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:start;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:500;font-size:15px}
+.g{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:6px;text-align:center;font-size:15px;line-height:1.45}
+.g>*{padding:12px 4px;border-radius:4px;display:grid;place-items:center}
+.g .n{background:var(--main);color:var(--bg);font-weight:700;font-size:22px}.g .o{border:1px dashed var(--line);color:var(--mute);font-size:14px}
+.g .h{color:var(--mute);padding-block:4px}
+.g .r{font-weight:700}
+.note{font-size:15px;color:var(--mute)}
+.ask{background:var(--deep);color:#fff}.ask p{color:#fbe3ec;margin:0}.ask h2{margin:0}
+form{display:grid;gap:14px}label{display:grid;gap:4px;font-weight:500}
+input,select,textarea,button{font:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:1px solid var(--mute);border-radius:4px;padding:9px 12px;min-height:46px;width:100%}
+textarea{min-height:104px;resize:vertical}button{cursor:pointer;width:auto;padding-inline:22px}
+button.go{background:var(--main);color:var(--bg);border-color:var(--main);font-weight:700}
+button:disabled{opacity:.6;cursor:default}:focus-visible{outline:3px solid var(--bad);outline-offset:2px}
+.act{display:flex;flex-wrap:wrap;gap:10px}.pv{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0}.pv:empty{display:none}audio{width:100%;max-width:420px;height:44px}button.live{border-color:var(--bad);color:var(--bad);font-weight:700;font-variant-numeric:tabular-nums}[hidden]{display:none!important}.msg{margin:0;font-size:15px}.msg:empty,#state:empty{display:none}.who{max-width:420px;margin-bottom:14px}.q{border-top:1px solid var(--line);padding:26px 0}.q h3{font-size:20px;line-height:1.6}
+.nt{border-top:1px solid var(--line);padding:14px 0}.nt p{white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0}.nt button{min-height:44px;font-size:14px;padding:4px 14px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}
+.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}
+.g{font-size:13px;gap:4px}}
+</style>
+</head>
+<body>
+<header><div class="in two">
+<div>
+<span class="draft">خطة أولية للنقاش، ديسمبر 2026</span>
+<h1>هل يصيب ChatGPT في تفسير شرط الواقف؟</h1>
+<p>قد يصح الحساب ويخطئ النموذج في تحديد من يستحق. في مسألة افتراضية، صرف نحو <strong>25,700 ريال من 210,000</strong> إلى غير مستحقيها بحسب قسمتنا المرجعية المبدئية، ثم صحّح القسمة لما وُجِّه إلى خطوات العمل.</p>
+<p>يدرس البحث هذه الأخطاء في الوقف الذري على المذهب الحنبلي، وما الذي يقللها.</p>
+<p>إعداد: مصطفى</p>
+</div>
+<figure>
+<svg viewBox="0 0 360 262" role="img" aria-label="شجرة المستحقين: للواقف أربعة أولاد هم صالح وفهد وناصر ونورة. نصيب ناصر يذهب إلى فهد ونورة، وأخطأ النموذج فأعطى منه ولدي صالح وابن نورة.">
+<g stroke="#c98aa5" stroke-width="1.5" fill="none"><path d="M180 38V58H45V76M180 58H135V76M180 58H225V76M180 58H315V76M315 118V200M315 160H278V200M225 118V200M45 118V200"/></g>
+<g fill="none" stroke-width="3"><path d="M171 97H190" stroke="#fff"/><path d="M99 97H81" stroke="#fff"/><path d="M189 91l9 6-9 6zM82 91l-9 6 9 6z" fill="#fff" stroke="none"/>
+<g stroke="#ffa483" stroke-dasharray="6 5"><path d="M146 120Q190 176 266 191"/><path d="M124 120Q110 170 74 206"/></g><path d="M267 184l9 13-15 1zM80 199l-13 12 16 0z" fill="#ffa483"/></g>
+<rect x="140" y="6" width="80" height="32" rx="4" fill="#fff"/><text x="180" y="27" style="fill:#5b1233;font-weight:700">الواقف</text>
+<g fill="#8a1c4d" stroke="#fff"><rect x="282" y="76" width="66" height="42" rx="4"/><rect x="99" y="76" width="72" height="42" rx="4"/><rect x="8" y="76" width="66" height="42" rx="4"/></g><rect x="198" y="76" width="58" height="42" rx="4" fill="#fff"/>
+<text x="315" y="94">صالح</text><text x="315" y="111">مات أولًا</text><text x="227" y="94" style="fill:#5b1233;font-weight:700">فهد</text><text x="227" y="111" style="fill:#5b1233">حيّ</text><text x="135" y="94">ناصر</text><text x="135" y="111">مات بلا ولد</text><text x="41" y="94">نورة</text><text x="41" y="111">ماتت آخرًا</text>
+<g fill="#5b1233" stroke="#fff"><rect x="312" y="200" width="42" height="32" rx="4"/><rect x="266" y="200" width="42" height="32" rx="4"/><rect x="190" y="200" width="70" height="32" rx="4"/><rect x="20" y="200" width="50" height="32" rx="4"/></g>
+<text x="333" y="221">ابن</text><text x="287" y="221">بنت</text><text x="225" y="221">3 أبناء</text><text x="45" y="221">ابن</text>
+</svg>
+<figcaption><span class="k"></span>نصيب ناصر لمن في درجته: فهد ونورة.<br><span class="k b"></span>خطأ النموذج: أدخل فيه من هم في الطبقة التالية.</figcaption>
+</figure>
+</div></header>
+
+<section><div class="in two top">
+<div><h2>النظار تُعرض عليهم قراءة آلية للصكوك، ولم نجد قياسًا محكّمًا لخطئها</h2></div>
+<div>
+<p>تعرض <a href="https://www.tabeed.com/ar/ai">منصة تأبيد</a> السعودية قراءة صك الوقف بنموذج لغوي، ثم يراجعها الناظر. ولم نجد في صفحاتها العامة قياسًا مستقلًا للدقة.</p>
+<p>ولم نقف على دراسة محكّمة اختبرت تفسير هذه النماذج لشروط الواقفين وما يترتب عليه من تحديد المستحقين. وهذه نتيجة بحثنا إلى الآن، لا جزم بعدم وجودها.</p>
+<p>ولم نجد كذلك ما يقيس مدى استعمال النظار لهذه النماذج، فلا يدّعي البحث انتشاره بينهم.</p>
+</div></div></section>
+
+<section class="soft"><div class="in">
+<h2>السؤال والفرضية</h2>
+<span class="tag">السؤال الرئيس المقترح</span>
+<p class="big">ما أنواع الخطأ التي يقع فيها ChatGPT عند تفسير شروط الواقفين في الوقف الذري، وأيها يقل بالتوجيه المنضبط، أو بالربط بالمصادر الفقهية، أو باجتماعهما؟</p>
+<span class="tag">الفرضية الحالية</span>
+<p class="big">إذا زُوِّد النموذج بالمصادر الفقهية قلَّ خطؤه في تفسير شرط الواقف، وإذا وُجِّه إلى التثبّت قبل الجواب قلَّ جزمه عند نقص المعلومات.</p>
+<div class="two top" style="margin-top:28px">
+<div><h3>العنوان الأول، وهو المرجّح الآن</h3><p>أخطاء الذكاء الاصطناعي في تفسير شروط الواقفين وسبل تقليلها: دراسة استطلاعية على الوقف الذري</p></div>
+<div><h3>العنوان الثاني</h3><p>أثر التوجيه المنضبط والمصادر الفقهية في تفسير الذكاء الاصطناعي لشروط الواقفين وتوزيع الريع: دراسة تجريبية أولية على الوقف الذري</p></div>
+</div>
+<p class="note">لم يُحسم العنوان. وقد يُكتب فيه «ChatGPT» بدل «الذكاء الاصطناعي» لأن التجربة لا تشمل غيره.</p>
+</div></section>
+
+<section><div class="in">
+<h2>التجربة الأولية: صحّح التوجيه خطأ النموذج</h2>
+<div class="two top">
+<div>
+<p>وقف رجل عمارة على أولاده الأربعة ثم أولادهم، طبقة بعد طبقة، للذكر مثل حظ الأنثيين. ومن مات عن ولد فنصيبه لولده، ومن مات عن غير ولد فنصيبه لمن في درجته. والغلة 210,000 ريال، على أن يُبدأ منها بالعمارة.</p>
+<p>في المرتين ذكر النموذج المجاني القاعدة الصحيحة وبحث في الويب، لكنه خالفها أولًا وطبّقها بعد التوجيه. <strong>فالظاهر أن الذي نقصه حسن التطبيق، لا المصدر.</strong> وإن تكرر ذلك احتاجت الفرضية إلى تعديل.</p>
+<p>وأصابت نسخة أخرى من ChatGPT من غير توجيه، ولم يُسجَّل إصدارها.</p>
+<h3>ما لا تثبته هذه التجربة</h3>
+<ul><li>هي مسألة واحدة، وجواب واحد لكل حالة.</li><li>كُتب التوجيه بعد رؤية الخطأ.</li><li>القسمة المرجعية مبدئية، ولم يعتمدها مختص بعد.</li><li>لم تُذكر تكلفة العمارة، فالمبالغ مشروطة بأنها لا تنقص الغلة.</li></ul>
+</div>
+<div>
+<p class="note" style="color:var(--ink)"><span class="k b" style="border-color:var(--bad);border-top-style:solid"></span>النسخة المجانية بلا توجيه<br><span class="k" style="border-color:var(--main)"></span>بعد التوجيه، وتطابق القسمة المرجعية المبدئية</p>
+<div id="bars"></div>
+<p class="note">المبالغ بالريال، مقربة. المسألة افتراضية والأسماء غير حقيقية.</p>
+</div></div>
+</div></section>
+
+<section class="soft"><div class="in">
+<h2>المنهج: خمسون محادثة على عشر مسائل</h2>
+<div class="two top">
+<div>
+<div class="g">
+<span class="h"></span><span class="h">بلا مساعدة</span><span class="h">بتوجيه</span><span class="h">بمصادر</span><span class="h">بهما معًا</span>
+<span class="r">ChatGPT المجاني</span><span class="n">10</span><span class="n">10</span><span class="n">10</span><span class="n">10</span>
+<span class="r">ChatGPT المدفوع</span><span class="n">10</span><span class="o">لا يُختبر</span><span class="o">لا يُختبر</span><span class="o">لا يُختبر</span>
+</div>
+<p class="note" style="margin-top:16px">تصميم مقترح لم يُعتمد بعد. ويجيب أيضًا عن سؤال عملي: هل يبلغ المجاني بالتوجيه والمصادر دقة المدفوع؟</p>
+<p>اختير ChatGPT لأنه الأوسع استخدامًا بين السعوديين الذين يستخدمون أدوات الذكاء الاصطناعي (87%)، بحسب <a href="https://scop.sa/wp-content/uploads/2026/09/AI-2026.pdf">استطلاع المركز السعودي لاستطلاعات الرأي 2026</a>. وهو عن عموم السعوديين، لا عن النظار.</p>
+</div>
+<ol>
+<li><strong>جمع المسائل</strong> من أحكام وفتاوى منشورة، مع حذف أسماء الأشخاص.</li>
+<li><strong>اعتماد الأجوبة المرجعية</strong> من مختص في الفقه الحنبلي قبل التجربة.</li>
+<li><strong>تثبيت المسائل والتوجيه</strong> قبل رؤية أي جواب، وفيها مسائل مكتملة وأخرى ناقصة المعلومات.</li>
+<li><strong>التجربة</strong> في محادثة مستقلة لكل سؤال، مع تسجيل الإصدار والتاريخ.</li>
+<li><strong>التقويم</strong> بعدد التفسيرات الخاطئة، وعدد المرات التي جزم فيها وكان عليه أن يسأل.</li>
+<li><strong>الإعلان</strong> عن كل النتائج، صوابها وخطئها.</li>
+</ol>
+</div></div></section>
+
+<section><div class="in">
+<h2>الدراسات القريبة تضيّق دعوى الجِدّة</h2>
+<table class="stack"><thead><tr><th>الدراسة</th><th>ما وجدته</th><th>ما يفرقها عن بحثنا</th></tr></thead><tbody id="lit"></tbody></table>
+<p class="note" style="margin-top:16px">قُرئ من أغلبها ملخصات أو أجزاء، وتلزم قراءتها كاملة قبل الاستشهاد بها.</p>
+</div></section>
+
+<section class="soft"><div class="in two top">
+<div><h2>حدود البحث</h2></div>
+<ul>
+<li>دراسة استطلاعية صغيرة، تصف النتائج ولا تعممها.</li>
+<li>يقتصر على ChatGPT، وقد تبدّل الشركة النموذج دون تنبيه.</li>
+<li>يقيس تفسير الشرط وتحديد المستحقين، ولا يقيس الدقة الحسابية.</li>
+<li>أحكام بعض البلدان على غير المذهب الحنبلي، ولم يُحسم كيف نتعامل معها.</li>
+<li>قد يعرف النموذج الأحكام المنشورة من قبل، فتُغيَّر الأسماء والأرقام.</li>
+</ul>
+</div></section>
+
+<section class="ask"><div class="in two">
+<div><h2>ما نرجو رأيكم فيه</h2></div>
+<p>هذه القرارات ما زالت مفتوحة. اكتبوا ملاحظتكم تحت كل سؤال أو سجّلوها بصوتكم، ثم احفظوها.</p>
+</div></section>
+
+<section id="notes"><div class="in">
+<label for="who" class="who">الاسم (اختياري)<input id="who" maxlength="80" autocomplete="name"></label>
+<p id="state" class="note" role="status">جارٍ الاتصال بالحفظ…</p>
+<div class="q two top" data-q="q1"><h3>1. هل المشكلة صالحة لبحث محكّم بهذا الحجم؟</h3></div>
+<div class="q two top" data-q="q2"><h3>2. أي العنوانين أدق؟</h3></div>
+<div class="q two top" data-q="q3"><h3>3. هل نقتصر على المذهب الحنبلي والأحكام السعودية، أم نقبل أحكامًا من بلدان أخرى؟</h3></div>
+<div class="q two top" data-q="q4"><h3>4. هل تكفي عشر مسائل ونسختان من ChatGPT؟</h3></div>
+<div class="q two top" data-q="q5"><h3>5. من ترشحون لاعتماد الأجوبة المرجعية؟</h3></div>
+<div class="q two top" data-q="general"><div><h2>ملاحظات عامة</h2><p>أي رأي آخر في الفكرة أو الخطة.</p></div></div>
+<p class="note">الملاحظات المحفوظة خاصة، ولا تظهر إلا من الرابط الخاص الذي أرسله الباحث.</p>
+</div></section>
+
+<script>
+{
+const D=[['فهد',77143,100000],['ابن نورة',47143,50000],['ابن صالح',57143,40000],['بنت صالح',28571,20000]];
+const b=(v,c)=>`<div class="bar ${c}"><i style="width:calc((100% - 76px)*${v/1e5})"></i>${v.toLocaleString('en')}</div>`;
+document.getElementById('bars').innerHTML=D.map(r=>`<div class="row"><b>${r[0]}</b>${b(r[1],'b')}${b(r[2],'')}</div>`).join('');
+const L=[
+['https://www.haqq.ai/blog/lebanese-family-waqf-legal-ai-benchmark','اختبار منصة HAQQ، 2026','أخطأت أغلب الأنظمة في مادة حاسمة عند إنشاء وقف ذري لبناني.','تجاري غير محكّم، ومسألة واحدة، وعن إنشاء وقف لا تفسير شرط قائم.'],
+['https://journals2.ums.ac.id/suhuf/article/download/11821/4621','Susanti وآخرون، 2025','نال ChatGPT-3.5 في أسئلة الوقف العامة 4.48 من 5 في الصحة، و4.03 في الكفاية.','معلومات عامة للمبتدئين، لا نزاع في شرط ولا تحديد مستحقين.'],
+['https://arxiv.org/html/2509.01081v1','Bouchekif وآخرون، 2025','تفاوتت النماذج في أسئلة المواريث من أقل من 50% إلى 93.4%.','مواريث باختيار من متعدد، لا تفسير ألفاظ واقف.'],
+['https://link.springer.com/article/10.1007/s10506-026-09535-4','IslamicLegalBench، 2026','بلغ أفضل نموذج 67.65%، ولم تنفع إضافة الأمثلة بانتظام.','فقه عام في عدة مذاهب، لا تجربة على شروط الواقفين.'],
+['https://arxiv.org/pdf/2509.23793','Transformer Tafsir، 2025','حسّنت المصادر المعرفة العامة 10 إلى 25 نقطة، والمواريث 1 إلى 4 فقط.','يؤيد أن نفع المصادر يختلف باختلاف المهمة.'],
+['https://arxiv.org/html/2604.19895','دراسة ستانفورد، 2026','عند نقص الوقائع أصابت النماذج مع المصادر نحو 15%، وبلغ إطار متعدد الخطوات 89%.','في إعانات البطالة الأمريكية، وإطارها أعقد من توجيه واحد.']];
+document.getElementById('lit').innerHTML=L.map(r=>`<tr><td><a href="${r[0]}"><bdi dir="rtl">${r[1]}</bdi></a></td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+}
+</script>
+<script>
+{
+const API='https://waqf.zarraqai.com/api.php';
+const KEY=new URLSearchParams(location.search).get('k')||'';
+const $=i=>document.getElementById(i);
+const off='الحفظ غير متاح الآن. اضغطوا «نسخ» وأرسلوا النص إلى الباحث.';
+let can=false;
+const MAX=120;
+const el=(t,x,c)=>{const e=document.createElement(t);e.textContent=x;if(c)e.className=c;return e};
+const api=async(path,opts={})=>{
+  const r=await fetch(API+path,{...opts,headers:{'X-Plan-Key':KEY,...(opts.headers||{})}});
+  if(!r.ok)throw new Error(r.status);
+  return r;
+};
+const K=[...document.querySelectorAll('.q')].map(q=>{
+  const k=q.dataset.q,title=q.querySelector('h2,h3').textContent,f=el('form','');
+  const l=el('label','ملاحظتكم');l.htmlFor='n-'+k;
+  const t=el('textarea','');t.id='n-'+k;t.maxLength=5000;
+  const s=el('button','حفظ','go'),c=el('button','نسخ'),m=el('p','','msg'),L=el('div',''),r=el('div','','act');
+  s.disabled=true;c.type='button';m.setAttribute('role','status');s.setAttribute('aria-label','حفظ ملاحظة: '+title);
+  const v=el('button','تسجيل صوتي'),pv=el('div','','pv'),fi=el('input','');
+  v.type='button';v.disabled=true;fi.type='file';fi.accept='audio/*';fi.hidden=true;fi.setAttribute('aria-label','إرفاق ملف صوتي: '+title);
+  let clip=null,rec=null,tick=0;
+  const setClip=(b,sec)=>{clip=b&&{b,sec};pv.textContent='';if(!b)return;
+    const a=el('audio','');a.controls=true;a.src=URL.createObjectURL(b);
+    const x=el('button','إزالة التسجيل');x.type='button';x.onclick=()=>{URL.revokeObjectURL(a.src);setClip(null);fi.value=''};pv.append(a,x)};
+  v.onclick=async()=>{
+    if(rec){rec.stop();return}
+    v.disabled=true;let st;
+    try{st=await navigator.mediaDevices.getUserMedia({audio:true});
+      const ty=['audio/webm;codecs=opus','audio/mp4'].find(x=>MediaRecorder.isTypeSupported(x)),parts=[],t0=Date.now();
+      rec=new MediaRecorder(st,{...(ty&&{mimeType:ty}),audioBitsPerSecond:16000});
+      const show=()=>{const n=Math.floor((Date.now()-t0)/1000);v.textContent='إيقاف التسجيل '+Math.floor(n/60)+':'+String(n%60).padStart(2,'0');if(n>=MAX&&rec?.state==='recording')rec.stop()};
+      rec.ondataavailable=e=>e.data.size&&parts.push(e.data);
+      rec.onstop=()=>{clearInterval(tick);st.getTracks().forEach(x=>x.stop());const ty=(rec.mimeType||'audio/webm').split(';')[0];rec=null;
+        v.classList.remove('live');v.textContent='تسجيل جديد';s.disabled=!can;
+        setClip(new Blob(parts,{type:ty}),Math.round((Date.now()-t0)/1000));m.textContent='استمعوا للتسجيل، ثم اضغطوا «حفظ».'};
+      rec.start(1000);s.disabled=true;v.classList.add('live');show();tick=setInterval(show,500);m.textContent='التسجيل جارٍ، وأقصاه دقيقتان.'}
+    catch{st?.getTracks().forEach(x=>x.stop());rec=null;v.hidden=true;fi.hidden=false;m.textContent='الميكروفون غير متاح هنا أو لم يُسمح به. إن سمحتم به للتو فأعيدوا المحاولة بعد تحديث الصفحة، أو أرفقوا ملفًا صوتيًا.'}
+    v.disabled=false};
+  fi.onchange=()=>{const x=fi.files[0];if(!x)return;if(!x.type.startsWith('audio/')||x.size>3e6){fi.value='';m.textContent='اختاروا ملفًا صوتيًا لا يزيد على 3 ميغابايت.';return}setClip(x,0);m.textContent='أُرفق الملف. اضغطوا «حفظ».'};
+  r.append(s,v,fi,c);f.append(l,t,r,pv,m,L);q.append(f);
+  f.onsubmit=async e=>{e.preventDefault();const text=t.value.trim();if(!can||rec)return;if(!text&&!clip){m.textContent='اكتبوا الملاحظة أو سجّلوها أولًا.';return}
+    s.disabled=true;m.textContent='جارٍ الحفظ…';
+    try{const fd=new FormData();fd.set('q',k);fd.set('topic',title);fd.set('text',text);fd.set('who',$('who').value.trim());
+      if(clip){fd.set('audio',clip.b,'note.'+(clip.b.type.includes('mp4')?'m4a':'webm'));fd.set('sec',clip.sec||0)}
+      await api('?action=add',{method:'POST',body:fd});
+      setClip(null);fi.value='';t.value='';m.textContent='حُفظت الملاحظة. شكرًا لكم.';await refresh()}
+    catch{m.textContent='لم تُحفظ الملاحظة، وهي باقية أمامكم. '+off}
+    s.disabled=!can};
+  c.onclick=async()=>{const x=t.value.trim();if(!x){m.textContent='اكتبوا الملاحظة أولًا.';return}
+    try{await navigator.clipboard.writeText(title+'\n'+x);m.textContent='نُسخ النص.'}catch{t.select();m.textContent='حُدّد النص، فانسخوه يدويًا.'}};
+  return{k,s,v,m,L}});
+const draw=N=>{
+  for(const o of K){o.L.textContent='';
+    N.filter(n=>n.q===o.k||(o.k==='general'&&!K.some(x=>x.k===n.q))).forEach(n=>{
+      const v=el('div','','nt'),day=n.at?new Date(n.at).toLocaleDateString('ar-u-ca-gregory-nu-latn',{day:'numeric',month:'long',year:'numeric'}):'';
+      const b=el('button','حذف');b.type='button';
+      b.onclick=async()=>{if(!b.dataset.ok){b.dataset.ok=1;b.textContent='تأكيد الحذف';setTimeout(()=>{delete b.dataset.ok;b.textContent='حذف'},4000);return}
+        b.disabled=true;try{const fd=new FormData();fd.set('id',n.id);await api('?action=delete',{method:'POST',body:fd});o.m.textContent='حُذفت الملاحظة.';await refresh()}catch{b.disabled=false;o.m.textContent='تعذّر الحذف.'}};
+      if(n.text)v.append(el('p',String(n.text)));
+      if(n.audio){const w=el('div','','pv'),g=el('button','استماع للملاحظة الصوتية');g.type='button';
+        g.onclick=async()=>{g.disabled=true;g.textContent='جارٍ التحميل…';
+          try{const r=await api('?action=audio&id='+encodeURIComponent(n.id));const u=URL.createObjectURL(await r.blob());
+            const a=el('audio','');a.controls=true;a.src=u;w.textContent='';w.append(a);a.play().catch(()=>{})}
+          catch{g.disabled=false;g.textContent='تعذّر التحميل، أعيدوا المحاولة'}};
+        w.append(g);v.append(w)}
+      v.append(el('span',[n.who,day].filter(Boolean).join('، ')+' ','note'),b);o.L.append(v)})}};
+async function refresh(){
+  const r=await api('?action=list');const d=await r.json();draw(d.notes||[]);
+}
+(async()=>{
+  if(!KEY){$('state').textContent='هذه الصفحة للقراءة. الملاحظات والحفظ من الرابط الخاص الذي يرسله الباحث.';return}
+  try{await refresh();can=true;K.forEach(o=>o.s.disabled=o.v.disabled=false);$('state').textContent='';}
+  catch(e){$('state').textContent=String(e.message)==='401'?'الرابط الخاص غير صحيح، فلا تظهر الملاحظات ولا تُحفظ.':off}
+})();
+}
+</script>
+</body>
+</html>
